@@ -5,7 +5,6 @@
 
 The installation process is intended to be short and painless.  Please let us
 know if it doesn't seem straightforward, and we'll work to make it better.
-http://sourceforge.net/tracker/?func=add&group_id=140256&atid=745978
 
 
                 INSTALLATION STEPS
