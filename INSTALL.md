@@ -1,28 +1,23 @@
-     Copyright 2006, 2007, Chris Hibbert.  Copyright 2005, 2006
-     CommerceNet Consortium, LLC.  All rights reserved.  This file is
-     published under the terms of the MIT license, a copy of which has
-     been included with this distribution in the LICENSE file.
 
+# Master Outline
 
-# Outline
-
-  * Configure the Zocalo server
-  * Start the database server
-  * Start the Zocalo server
-  * How to Configure and Run Markets
-  * How to Create New Accounts
-  * Navigation
+* Configure the Zocalo server
+* Start the database server
+* Start the Zocalo server
+* How to Configure and Run Markets
+* How to Create New Accounts
+* Navigation
 
 **************************************************
 
 ## Configure the Zocalo server
 
-	 * SET THE ADMIN PASSWORD
-	 * SET THE USERS' CURRENCY ALLOCATION
-	 * SPECIFY THE PORT
-	 * CONFIGURE THE LOCATION OF THE DATABASE.
-	 * CONFIGURE THE MAIL SYSTEM
-	 * SET FLAG FOR COST LIMITS IF DESIRED
+* SET THE ADMIN PASSWORD
+* SET THE USERS' CURRENCY ALLOCATION
+* SPECIFY THE PORT
+* CONFIGURE THE LOCATION OF THE DATABASE.
+* CONFIGURE THE MAIL SYSTEM
+* SET FLAG FOR COST LIMITS IF DESIRED
 
 The following parameters can be modified by editing the file
 etc/zocalo.conf.
@@ -34,7 +29,7 @@ etc/zocalo.conf.  The default value (the word "unsafe") is published in
 the clear!  **You must change this password -- to something people won't
 guess, of course -- to have any security**!
 
-   `admin.password: unsafe`
+   admin.password: unsafe
 
 You authenticate as admin by logging in with any name (whether known to the
 system or not) and the password from etc/config.  After you have
@@ -47,7 +42,7 @@ admin authentication by logging in without a password.
 You can modify the initial amount of currency that users get in their
 accounts by changing initial.user.funds.  It's $1000 to start with.
 
-    `initial.user.funds: 1000`
+    initial.user.funds: 1000
 
 
 ### SPECIFY THE PORT
@@ -60,7 +55,7 @@ run on low-numbered ports, so we have a default of 30000.  If you want
 to use another port in order to get past a firewall or because port 80 is
 available, you can change this parameter.
 
-    `server.port: 30000`
+    server.port: 30000
 
 
 ### CONFIGURE THE LOCATION OF THE DATABASE.
@@ -92,7 +87,7 @@ messages.
 If you use a mail server (like Gmail.com) that supports TLS for security,
 you should change mail.secure: to true, and add
 
-    `mail.port: 465`
+    mail.port: 465
 
 When new users register with the server, it automatically sends them
 email with a secret url for them to visit to confirm their
