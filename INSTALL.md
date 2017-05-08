@@ -101,7 +101,7 @@ provided on these outgoing messages.
 A new feature allows user's screens to accept input in terms of a cost
 limit rather than a quantity limit.  (Users specify a maximum cost of
 an order rather than a maximum quantity.)  This is currently
-configurable at install time, and aplies to all multi-market
+configurable at install time, and applies to all multi-market
 purchasing.  If you want this functionality, specify 
 
     useCostLimit: true
@@ -112,8 +112,10 @@ in the configuration file.
 
 ## Start the Database server
 
-Run the script `bin/startDB`.  This will start the database server in the
+Run the script `bin/DB/startDB`.  This will start the database server in the
 background.  If the database doesn't exist, it will be initialized.
+
+NB: it appears that the jar directory needs to be moved up to the Zocalo project directory.
 
 **************************************************
 
